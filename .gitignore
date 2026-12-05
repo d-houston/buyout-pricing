@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Downloaded and generated files (assumptions/ IS committed)
+data/
+output/
+
+# Editors
+.idea/
+.vscode/

@@ -1,0 +1,9 @@
+[project]
+name = "buyout-pricing"
+version = "0.1.0"
+description = "Indicative buy-in / buy-out pricing for UK defined benefit pensioners, from public ONS and Bank of England data"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
